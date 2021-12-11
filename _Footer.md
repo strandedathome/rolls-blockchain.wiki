@@ -1,1 +1,1 @@
-[PecanRolls Blockchain](https://pecanrolls.net) An accelerated reward system for early adopters based on PoST Chia™
+[PecanRolls Blockchain](https://pecanrolls.net) | An accelerated reward system for early adopters based on PoST Chia™
